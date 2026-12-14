@@ -197,7 +197,7 @@ export default function Home() {
                       className="font-bold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300"
                     >
                       SYNERGIZE
-                    </a>
+                    </a>: &ldquo;Synergizing Numerical Methods and Machine Learning for a new generation of computational models&rdquo;
                   </p>
                 </div>
               </div>

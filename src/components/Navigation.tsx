@@ -9,7 +9,6 @@ const navigation = [
   { name: 'About', href: '#about' },
   { name: 'Publications', href: '#publications' },
   { name: 'Teaching', href: '#teaching' },
-  { name: 'Contact', href: '#contact' },
 ]
 
 export default function Navigation() {
