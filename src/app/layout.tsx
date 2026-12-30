@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: 'Matteo Garbelli - Postdoc Researcher in Applied Mathematics',
     template: '%s | Matteo Garbelli'
   },
-  description: 'Postdoc Researcher in Applied Mathematics at University of Verona. Stochastic Processes, Machine Learning, Mean Field Games, and Energy Markets.',
+  description: 'Postdoc Researcher in Applied Mathematics at Politecnico di Milano. Stochastic Processes, Machine Learning, Mean Field Games, and Energy Markets.',
   keywords: [
     'Matteo Garbelli',
     'Applied Mathematics',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     'Mean Field Games',
     'Energy Markets',
     'Mathematical Finance',
-    'University of Verona',
+    'Politecnico di Milano',
     'Postdoc Researcher',
     'Academic Research',
     'Publications',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   category: 'Academic',
   openGraph: {
     title: 'Matteo Garbelli - Postdoc Researcher in Applied Mathematics',
-    description: 'Postdoc Researcher in Applied Mathematics at University of Verona. Stochastic Processes, Machine Learning, Mean Field Games, and Energy Markets.',
+    description: 'Postdoc Researcher in Applied Mathematics at Politecnico di Milano. Stochastic Processes, Machine Learning, Mean Field Games, and Energy Markets.',
     url: 'https://matteogarbelli.github.io',
     siteName: 'Matteo Garbelli - Academic Portfolio',
     images: [{
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Matteo Garbelli - Postdoc Researcher in Applied Mathematics',
-    description: 'Postdoc Researcher in Applied Mathematics at University of Verona. Stochastic Processes, Machine Learning, Mean Field Games, and Energy Markets.',
+    description: 'Postdoc Researcher in Applied Mathematics at Politecnico di Milano. Stochastic Processes, Machine Learning, Mean Field Games, and Energy Markets.',
     images: ['https://matteogarbelli.github.io/images/profile.png'],
   },
   robots: {
@@ -57,9 +57,6 @@ export const metadata: Metadata = {
     'max-image-preview': 'large',
     'max-snippet': -1,
     'max-video-preview': -1,
-  },
-  verification: {
-    google: 'your-google-site-verification-code', // Replace with your actual Google Search Console verification code
   },
   alternates: {
     canonical: 'https://matteogarbelli.github.io',
@@ -90,14 +87,14 @@ export default function RootLayout({
               "jobTitle": "Postdoc Researcher in Applied Mathematics",
               "affiliation": {
                 "@type": "Organization",
-                "name": "University of Verona"
+                "name": "Politecnico di Milano"
               },
               "url": "https://matteogarbelli.github.io",
               "image": "https://matteogarbelli.github.io/images/profile.png",
               "sameAs": [
-                "https://scholar.google.com/citations?user=your-google-scholar-id",
+                "https://scholar.google.com/citations?user=XuqRLqUAAAAJ",
                 "https://github.com/matteogarbelli",
-                "https://orcid.org/your-orcid-id"
+                "https://orcid.org/0000-0003-1642-0846"
               ],
               "knowsAbout": [
                 "Applied Mathematics",
@@ -108,6 +105,10 @@ export default function RootLayout({
                 "Mathematical Finance"
               ],
               "alumniOf": [
+                {
+                  "@type": "Organization",
+                  "name": "University of Trento"
+                },
                 {
                   "@type": "Organization",
                   "name": "University of Verona"

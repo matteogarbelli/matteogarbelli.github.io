@@ -258,7 +258,8 @@ export default function Home() {
                   title: "Reinforcement Learning for Bidding Strategy Optimization in Day-Ahead Energy Market",
                   venue: "Energy Economics",
                   year: "2025",
-                  url: "https://doi.org/10.1016/j.eneco.2025.108673"
+                  url: "https://doi.org/10.1016/j.eneco.2025.108673",
+                  codeUrl: "https://github.com/matteogarbelli/ddpg-day-ahead-bidding"
                 },
                 {
                   title: "Time-Delayed Generalized BSDEs",
@@ -301,6 +302,17 @@ export default function Home() {
                     <ExternalLink className="mr-1 h-4 w-4" />
                     View Publication
                   </a>
+                  {publication.codeUrl && (
+                    <a
+                      href={publication.codeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ml-6 inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300"
+                    >
+                      <Github className="mr-1 h-4 w-4" />
+                      Code
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
